@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Золота Ложка - Ресторан преміум-класу | Вишукана кухня</title>
+    <meta name="description"
+        content="Золота Ложка - ресторан преміум-класу. Авторська кухня, вишукані страви та неповторна атмосфера.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="team-styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">Золота Ложка</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Головна</a></li>
+                <li><a href="#about" class="nav-link">Про нас</a></li>
+                <li><a href="#menu" class="nav-link">Меню</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#contact" class="nav-link">Контакти</a></li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Забронювати</a>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Full Width with Video Background -->
+    <section class="hero-fullwidth" id="home">
+        <!-- Video Background -->
+        <div class="hero-video-bg">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920&q=80" alt="Restaurant"
+                class="hero-bg-image">
+            <div class="hero-overlay"></div>
+        </div>
+
+        <!-- Animated Particles -->
+        <div class="particles-container">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="container hero-content-center">
+            <div class="hero-text-center" data-aos="fade-up">
+                <div class="hero-badge-large">
+                    <span class="pulse-dot"></span>
+                    Відкрито щодня • 12:00 - 23:00
+                </div>
+
+                <h1 class="hero-title-large">
+                    Смак, що <span class="gradient-text">захоплює</span>
+                </h1>
+
+                <p class="hero-description-large">
+                    Авторська кухня від шеф-кухаря світового рівня<br>
+                    Вишукана атмосфера та бездоганний сервіс
+                </p>
+
+                <div class="hero-buttons-center">
+                    <a href="#contact" class="btn btn-primary btn-xl">
+                        Забронювати столик
+                        <svg width="24" height="24" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#menu" class="btn btn-secondary btn-xl">
+                        Переглянути меню
+                    </a>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar" data-aos="fade-up" data-aos-delay="200">
+                <div class="stat-item-large">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-content">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label">Років досвіду</div>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item-large">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-content">
+                        <div class="stat-number">5★</div>
+                        <div class="stat-label">Michelin</div>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item-large">
+                    <div class="stat-icon">🍽️</div>
+                    <div class="stat-content">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Страв</div>
+                    </div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item-large">
+                    <div class="stat-icon">👥</div>
+                    <div class="stat-content">
+                        <div class="stat-number">10K+</div>
+                        <div class="stat-label">Гостей</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section - Asymmetric Layout -->
+    <section class="about-asymmetric" id="about">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-badge">Наша історія</span>
+                <h2 class="section-title">Кулінарне мистецтво у кожній страві</h2>
+                <p class="section-description">
+                    Ми створили простір, де традиції зустрічаються з інноваціями. Кожна страва - це результат
+                    багаторічного досвіду та пристрасті до кулінарії.
+                </p>
+            </div>
+
+            <!-- Features Cards Grid -->
+            <div class="features-cards-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Award Card -->
+                <div class="feature-card-modern" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="feature-card-icon">
+                        <div class="icon-circle">🎖️</div>
+                    </div>
+                    <h3>Міжнародні нагороди</h3>
+                    <p class="feature-card-text">12+ престижних кулінарних премій та визнання від світових експертів</p>
+                    <div class="feature-badge-bottom">Премія року 2024</div>
+                </div>
+
+                <!-- Fresh Products Card -->
+                <div class="feature-card-modern feature-card-featured" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="featured-badge-feature">Наша гордість</div>
+                    <div class="feature-card-icon">
+                        <div class="icon-circle">🌿</div>
+                    </div>
+                    <h3>Свіжі продукти</h3>
+                    <p class="feature-card-text">Щоденні поставки від місцевих фермерів. Тільки органічні та екологічно
+                        чисті інгредієнти</p>
+                    <div class="feature-stats">
+                        <div class="stat-mini">
+                            <span class="stat-number-mini">100%</span>
+                            <span class="stat-label-mini">Органіка</span>
+                        </div>
+                        <div class="stat-mini">
+                            <span class="stat-number-mini">24/7</span>
+                            <span class="stat-label-mini">Свіжість</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team Card -->
+                <div class="feature-card-modern" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="feature-card-icon">
+                        <div class="icon-circle">👨‍�</div>
+                    </div>
+                    <h3>Досвідчена команда</h3>
+                    <p class="feature-card-text">Шеф-кухарі світового рівня з досвідом роботи у Michelin ресторанах</p>
+                    <div class="feature-badge-bottom">15+ років досвіду</div>
+                </div>
+            </div>
+
+            <!-- Images Gallery -->
+            <div class="about-images-grid" data-aos="fade-up" data-aos-delay="400">
+                <div class="about-image-card" data-aos="flip-left" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Fine Dining"
+                        class="about-img">
+                    <div class="about-image-overlay">
+                        <div class="about-image-badge">
+                            <span class="badge-icon">✨</span>
+                            <span>Преміум якість</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image-card" data-aos="flip-left" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Chef Cooking"
+                        class="about-img">
+                    <div class="about-image-overlay">
+                        <div class="about-image-badge">
+                            <span class="badge-icon">🔥</span>
+                            <span>Майстерність</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Button -->
+            <div class="section-cta" data-aos="fade-up" data-aos-delay="500">
+                <a href="#menu" class="btn btn-primary btn-xl">
+                    Переглянути меню
+                    <svg width="24" height="24" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+        </div>>
+    </section>
+
+    <!-- Menu Section - Masonry Grid -->
+    <section class="menu-masonry" id="menu">
+        <div class="container-wide">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-badge">Наше меню</span>
+                <h2 class="section-title">Вишукані страви</h2>
+                <p class="section-description">
+                    Обирайте з найкращих позицій нашого авторського меню
+                </p>
+            </div>
+
+            <div class="menu-grid-masonry">
+                <!-- Large Card 1 -->
+                <div class="menu-card menu-card-large" data-aos="zoom-in" data-aos-delay="0">
+                    <div class="menu-card-visual steak-visual">
+                        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80"
+                            alt="Premium Steak" class="menu-image">
+                        <div class="menu-badge-top">Популярне</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-icon-large">🥩</div>
+                        <h3>Стейки преміум</h3>
+                        <p>Найкращі відрубки м'яса, приготовані до досконалості на грилі з дубовим вугіллям</p>
+                        <ul class="menu-items-list">
+                            <li><span>Рібай стейк</span><span class="price-tag">950 ₴</span></li>
+                            <li><span>Філе міньйон</span><span class="price-tag">1100 ₴</span></li>
+                            <li><span>Томагавк стейк</span><span class="price-tag">1850 ₴</span></li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-full">Замовити</a>
+                    </div>
+                </div>
+
+                <!-- Featured Card -->
+                <div class="menu-card menu-card-featured" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="featured-glow"></div>
+                    <div class="menu-card-visual seafood-visual">
+                        <img src="https://images.unsplash.com/photo-1559737558-2f5a35f4523e?w=800&q=80" alt="Seafood"
+                            class="menu-image">
+                        <div class="menu-badge-top menu-badge-gold">Хіт сезону</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-icon-large">🦞</div>
+                        <h3>Морепродукти</h3>
+                        <p>Свіжі делікатеси з морських глибин, доставлені сьогодні вранці</p>
+                        <ul class="menu-items-list">
+                            <li><span>Лобстер термідор</span><span class="price-tag">1450 ₴</span></li>
+                            <li><span>Тигрові креветки</span><span class="price-tag">890 ₴</span></li>
+                            <li><span>Устриці свіжі (6 шт)</span><span class="price-tag">750 ₴</span></li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary btn-full">Замовити зараз</a>
+                    </div>
+                </div>
+
+                <!-- Medium Card 1 -->
+                <div class="menu-card menu-card-medium" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="menu-card-visual pasta-visual">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Pasta"
+                            class="menu-image">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-icon-large">🍝</div>
+                        <h3>Паста & Різотто</h3>
+                        <p>Італійські класики з авторським підходом</p>
+                        <ul class="menu-items-list">
+                            <li><span>Трюфельне різотто</span><span class="price-tag">680 ₴</span></li>
+                            <li><span>Карбонара</span><span class="price-tag">450 ₴</span></li>
+                            <li><span>Паста з морепродуктами</span><span class="price-tag">590 ₴</span></li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-full">Замовити</a>
+                    </div>
+                </div>
+
+                <!-- Medium Card 2 -->
+                <div class="menu-card menu-card-medium" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="menu-card-visual dessert-visual">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Dessert"
+                            class="menu-image">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-icon-large">🍰</div>
+                        <h3>Десерти</h3>
+                        <p>Солодкі шедеври від кондитера</p>
+                        <ul class="menu-items-list">
+                            <li><span>Тірамісу класичне</span><span class="price-tag">280 ₴</span></li>
+                            <li><span>Шоколадний фондан</span><span class="price-tag">320 ₴</span></li>
+                            <li><span>Крем-брюле</span><span class="price-tag">260 ₴</span></li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline btn-full">Замовити</a>
+                    </div>
+                </div>
+
+                <!-- Small Cards -->
+                <div class="menu-card menu-card-small" data-aos="fade-up" data-aos-delay="300">
+                    <div class="menu-icon-medium">🍷</div>
+                    <h4>Винна карта</h4>
+                    <p>150+ позицій найкращих вин світу</p>
+                    <a href="#contact" class="link-gold">Переглянути →</a>
+                </div>
+
+                <div class="menu-card menu-card-small" data-aos="fade-up" data-aos-delay="350">
+                    <div class="menu-icon-medium">🥗</div>
+                    <h4>Салати</h4>
+                    <p>Свіжі овочі та унікальні соуси</p>
+                    <a href="#contact" class="link-gold">Переглянути →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Team Cards -->
+    <section class="gallery-showcase" id="gallery">
+        <div class="container">
+            <div class="section-header-center" data-aos="fade-up">
+                <span class="section-badge">Атмосфера</span>
+                <h2 class="section-title">Наша команда</h2>
+                <p class="section-description">
+                    Професіонали, які створюють кулінарні шедеври
+                </p>
+            </div>
+
+            <!-- Team Cards Grid -->
+            <div class="team-cards-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Chef 1 -->
+                <div class="team-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="team-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Chef"
+                            class="team-image">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#" class="team-social-link">📷</a>
+                                <a href="#" class="team-social-link">💬</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Олександр Бондаренко</h3>
+                        <p class="team-role">Шеф-кухар</p>
+                        <p class="team-exp">20 років досвіду • Мішлен</p>
+                        <div class="team-badge-michelin">⭐ Michelin</div>
+                    </div>
+                </div>
+
+                <!-- Chef 2 -->
+                <div class="team-card team-card-featured" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="featured-badge-team">Головний шеф</div>
+                    <div class="team-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=800&q=80" alt="Chef"
+                            class="team-image">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#" class="team-social-link">📷</a>
+                                <a href="#" class="team-social-link">💬</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Харуто Сайто</h3>
+                        <p class="team-role">Су-шеф</p>
+                        <p class="team-exp">12 років досвіду</p>
+                        <div class="team-stats-mini">
+                            <div class="team-stat">
+                                <span class="team-stat-number">200+</span>
+                                <span class="team-stat-label">Страв</span>
+                            </div>
+                            <div class="team-stat">
+                                <span class="team-stat-number">5★</span>
+                                <span class="team-stat-label">Рейтинг</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chef 3 -->
+                <div class="team-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="team-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?w=600&q=80"
+                            alt="Pastry Chef" class="team-image">
+                        <div class="team-overlay">
+                            <div class="team-social">
+                                <a href="#" class="team-social-link">📷</a>
+                                <a href="#" class="team-social-link">💬</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="team-info">
+                        <h3>Ігор Савченко</h3>
+                        <p class="team-role">Кондитер</p>
+                        <p class="team-exp">15 років досвіду</p>
+                        <div class="team-badge-michelin">🏆 Нагороди</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Restaurant Ambiance Images -->
+            <div class="ambiance-images-grid" data-aos="fade-up" data-aos-delay="400">
+                <div class="ambiance-card" data-aos="flip-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=600&q=80"
+                        alt="Restaurant Interior" class="ambiance-img">
+                    <div class="ambiance-overlay">
+                        <p class="ambiance-label">Вишуканий інтер'єр</p>
+                    </div>
+                </div>
+                <div class="ambiance-card" data-aos="flip-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80"
+                        alt="Romantic Atmosphere" class="ambiance-img">
+                    <div class="ambiance-overlay">
+                        <p class="ambiance-label">Романтична атмосфера</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section - Centered Cards Layout -->
+    <section class="contact-centered" id="contact">
+        <!-- Background Image with Overlay -->
+        <div class="contact-bg-wrapper">
+            <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=1920&q=80" alt="Restaurant"
+                class="contact-bg-full">
+            <div class="contact-overlay-gradient"></div>
+        </div>
+
+        <div class="container">
+            <!-- Section Header -->
+            <div class="contact-header-center" data-aos="fade-up">
+                <span class="section-badge">Зв'яжіться з нами</span>
+                <h2 class="section-title">Завітайте до нас</h2>
+                <p class="section-description">
+                    Ми завжди раді бачити вас у нашому ресторані. Забронюйте столик або зв'яжіться з нами
+                </p>
+            </div>
+
+            <!-- Contact Cards Grid -->
+            <div class="contact-cards-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Location Card -->
+
+
+                <!-- Phone Card -->
+                <div class="contact-card contact-card-featured" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="featured-badge-contact">Зателефонуйте</div>
+                    <div class="contact-card-icon">
+                        <div class="icon-circle">📞</div>
+                    </div>
+                    <h3>Телефони</h3>
+                    <p class="contact-card-text">
+                        <a href="tel:+380449234164" class="phone-link">+380 44 923 4164</a><br>
+                        <a href="tel:+380635901452" class="phone-link">+380 63 590 1452</a>
+                    </p>
+                    <p class="contact-card-subtext">Працюємо щодня з 12:00 до 23:00</p>
+                </div>
+
+                <!-- Email Card -->
+                <div class="contact-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="contact-card-icon">
+                        <div class="icon-circle">✉️</div>
+                    </div>
+                    <h3>Email</h3>
+                    <p class="contact-card-text">
+                        <a href="mailto:info@goldspoon.ua" class="email-link">info@goldspoon.ua</a><br>
+                        <a href="mailto:booking@goldspoon.ua" class="email-link">booking@goldspoon.ua</a>
+                    </p>
+                    <a href="mailto:info@goldspoon.ua" class="contact-link">
+                        Написати листа →
+                    </a>
+                </div>
+            </div>
+
+            <!-- Booking Form Section -->
+            <div class="booking-form-wrapper" data-aos="fade-up" data-aos-delay="400">
+                <div class="booking-form-card">
+                    <div class="booking-header">
+                        <div class="booking-icon">🍽️</div>
+                        <h3>Онлайн бронювання</h3>
+                        <p>Заповніть форму і отримайте підтвердження протягом 15 хвилин</p>
+                    </div>
+
+                    <form class="booking-form" id="contactForm">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required>
+                                <label for="name">Ваше ім'я</label>
+                                <span class="form-icon">👤</span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" required>
+                                <label for="phone">Телефон</label>
+                                <span class="form-icon">📱</span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="date" id="date" name="date" required>
+                                <label for="date">Дата візиту</label>
+                                <span class="form-icon">📅</span>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="time" id="time" name="time" required>
+                                <label for="time">Час візиту</label>
+                                <span class="form-icon">⏰</span>
+                            </div>
+
+                            <div class="form-group">
+                                <select id="guests" name="guests" required>
+                                    <option value="">Кількість гостей</option>
+                                    <option value="1">1 персона</option>
+                                    <option value="2">2 персони</option>
+                                    <option value="3-4">3-4 персони</option>
+                                    <option value="5-6">5-6 персон</option>
+                                    <option value="7+">7+ персон</option>
+                                </select>
+                                <label for="guests">Гості</label>
+                                <span class="form-icon">👥</span>
+                            </div>
+
+                            <div class="form-group form-group-full">
+                                <textarea id="message" name="message" rows="3"></textarea>
+                                <label for="message">Додаткові побажання (опціонально)</label>
+                                <span class="form-icon">💬</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-xl btn-full">
+                            Забронювати столик
+                            <svg width="24" height="24" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </button>
+
+                        <p class="form-note">
+                            <span class="note-icon">🔒</span>
+                            Ваші дані захищені та не передаються третім особам
+                        </p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Social Media & Hours -->
+            <div class="contact-bottom-info" data-aos="fade-up" data-aos-delay="500">
+                <div class="hours-card">
+                    <h4>⏰ Графік роботи</h4>
+                    <div class="hours-list">
+                        <div class="hours-item">
+                            <span>Понеділок - Субота</span>
+                            <span class="hours-time">12:00 - 23:00</span>
+                        </div>
+                        <div class="hours-item">
+                            <span>Неділя</span>
+                            <span class="hours-time">12:00 - 22:00</span>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+    </button>
+
+    <p class="form-note">Бронювання підтверджується протягом 15 хвилин</p>
+    </form>
+    </div>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="footer-content-modern">
+                <div class="footer-brand-large">
+                    <div class="logo logo-large">
+                        <span class="logo-icon">🍽️</span>
+                        <span class="logo-text">Золота Ложка</span>
+                    </div>
+                    <p class="footer-tagline">Смак, що захоплює</p>
+                    <p class="footer-description">Ресторан преміум-класу з авторською кухнею та бездоганним сервісом</p>
+                </div>
+
+                <div class="footer-links-group">
+                    <div class="footer-links">
+                        <h4>Навігація</h4>
+                        <ul>
+                            <li><a href="#home">Головна</a></li>
+                            <li><a href="#about">Про нас</a></li>
+                            <li><a href="#menu">Меню</a></li>
+                            <li><a href="#gallery">Галерея</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links">
+                        <h4>Меню</h4>
+                        <ul>
+                            <li><a href="#menu">Стейки</a></li>
+                            <li><a href="#menu">Морепродукти</a></li>
+                            <li><a href="#menu">Паста</a></li>
+                            <li><a href="#menu">Десерти</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-contact-modern">
+                        <h4>Контакти</h4>
+                        <p>вул. Хрещатик, 25, Київ</p>
+                        <p>+380 44 123 4567</p>
+                        <p>info@goldspoon.ua</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom-modern">
+                <p>&copy; 2025 Золота Ложка. Всі права захищені.</p>
+                <div class="footer-links-bottom">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
